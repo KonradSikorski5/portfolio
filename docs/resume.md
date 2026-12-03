@@ -24,7 +24,8 @@ Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · ru
 ### Exit Fresh: team business project (with Safwaan) · IS117 · Fall 2026 · *in progress*
 [https://konradsikorski5.github.io/is117-group-business/](https://konradsikorski5.github.io/is117-group-business/)
 - Picked the business idea (an interior car-care kit with a scent) and checked three competitor sites (Chemical Guys, Armor All, Little Trees).
-- Wrote the shared research and set up the team's documentation site and review issue.
+- Wrote the shared research and set up the team's documentation site and review issues.
+- Built the kit-first store page with a "What's inside" list and a price summary that updates when a refill is added, with automated price tests. The teammate reviewed and approved it before it was merged.
 
 ### Career research site · IS117 · Fall 2026
 [https://konradsikorski5.github.io/fde-career-research/](https://konradsikorski5.github.io/fde-career-research/)
@@ -34,4 +35,4 @@ Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · ru
 *Note:* These are course projects, not jobs. No work experience or results are claimed.
 
 ---
-*Web version of my résumé. Last updated Nov 16, 2026.*
+*Web version of my résumé. Last updated Dec 3, 2026.*
