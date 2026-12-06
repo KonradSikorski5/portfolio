@@ -8,7 +8,7 @@
 - **Two options I compared:** a clean modernist design and a bold postmodernist one, with the same words in both. I chose the bold yellow one. The modernist one felt "too simple," and the yellow one "looked like a site I would buy from."
 - **What I did:** chose the audience, the brand name, the promise, the logo idea, and two honest persuasion choices. **The code was written with AI help (Claude).** I ran the checks and browser tests.
 - **What feedback changed:** a classmate (Safwaan) asked for fabric numbers. I said no, because the shirt is fictional and I won't make up claims, and he agreed. He also asked about keyboard users, so I added a test that fails if the focus outline goes missing. My professor asked me to remove "comfortable" claims I couldn't prove, and I did.
-- **Classmate test (Dec 6):** Safwaan tried both versions without help, and both of his orders were still there after reload. On Version B he had to scroll a lot to get to the sizes, so I added a "Skip to sizes" link ([issue #10](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10)). He found Version A easier, and A is the one I'd launch. Waiting on his retry.
+- **Classmate test (Dec 6):** Safwaan tried both versions without help, and both of his orders were still there after reload. On Version B he had to scroll a lot to get to the sizes, so I added a "Skip to sizes" link ([issue #10](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10)). He tried again and got there right away. He found Version A easier, and A is the one I'd launch.
 
 ### Exit Fresh: a car cleaning kit (team project with Safwaan)
 
