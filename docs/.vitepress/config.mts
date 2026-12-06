@@ -25,6 +25,14 @@ export default defineConfig({
           { text: 'Résumé', link: '/resume' }
         ]
       },
+      {
+        text: 'Case studies',
+        items: [
+          { text: 'Full Shift (T-shirt store)', link: '/projects/full-shift' },
+          { text: 'Exit Fresh (team project)', link: '/projects/exit-fresh' },
+          { text: 'This portfolio', link: '/projects/portfolio' }
+        ]
+      },
     ],
     outline: { level: [2, 3], label: 'On this page' },
     footer: {

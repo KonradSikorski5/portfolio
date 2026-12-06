@@ -2,6 +2,8 @@
 
 ### Full Shift: a T-shirt store for students who work
 
+**[Read the full case study →](/projects/full-shift)**
+
 [Live site](https://konradsikorski5.github.io/is117-brand-studio-ks2334/) · [Code (GitHub)](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md) · individual project
 
 - **Who it's for:** students who go from class straight to a shift. I picked them after comparing Buck Mason, ASKET, and Uniqlo, because none of those stores spoke to that audience.
@@ -11,6 +13,8 @@
 - **Classmate test (Dec 6):** Safwaan tried both versions without help, and both of his orders were still there after reload. On Version B he had to scroll a lot to get to the sizes, so I added a "Skip to sizes" link ([issue #10](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10)). He tried again and got there right away. He found Version A easier, and A is the one I'd launch.
 
 ### Exit Fresh: a car cleaning kit (team project with Safwaan)
+
+**[Read the full case study →](/projects/exit-fresh)**
 
 [Store: my Version A](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Safwaan's Version B](https://konradsikorski5.github.io/is117-group-business/store/b.html) · [Research site](https://konradsikorski5.github.io/is117-group-business/) · [Shared code (GitHub)](https://github.com/KonradSikorski5/is117-group-business) · team of two · **in progress**
 
