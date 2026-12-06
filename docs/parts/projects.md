@@ -12,11 +12,11 @@
 
 ### Exit Fresh: a car cleaning kit (team project with Safwaan)
 
-[Store (my Version A)](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Research site](https://konradsikorski5.github.io/is117-group-business/) · [Shared code (GitHub)](https://github.com/KonradSikorski5/is117-group-business) · team of two · **in progress**
+[Store: my Version A](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Safwaan's Version B](https://konradsikorski5.github.io/is117-group-business/store/b.html) · [Research site](https://konradsikorski5.github.io/is117-group-business/) · [Shared code (GitHub)](https://github.com/KonradSikorski5/is117-group-business) · team of two · **in progress**
 
 - **What it is:** a small kit for the inside of your car (wipes, cloth, brush, and a scent you pick) for students who commute.
 - **My part so far:** picked the idea, checked 3 competitor sites (Chemical Guys, Armor All, Little Trees), wrote the research, set up our site, and wrote the plan. **Built** the [Version A store page](https://konradsikorski5.github.io/is117-group-business/store/a.html), the "What's inside" list, and the price summary ([PR #4](https://github.com/KonradSikorski5/is117-group-business/pull/4), approved by Safwaan and merged Nov 29).
-- **Safwaan's part so far:** reviewed the research, added a Chemical Guys scent observation, questioned our scent assumption, reviewed the plan, and reviewed and approved my Version A. **In progress:** Version B, the scent picker and refill, and checkout ([issue #5](https://github.com/KonradSikorski5/is117-group-business/issues/5)).
+- **Safwaan's part so far:** reviewed the research, added a Chemical Guys scent observation, questioned our scent assumption, reviewed the plan, and reviewed and approved my Version A. **Built** Version B, the scent picker and refill, and checkout ([PR #9](https://github.com/KonradSikorski5/is117-group-business/pull/9)), which I reviewed, tested, and merged on Dec 6. We each tested the other's version: pick Unscented, add a refill, order, reload, and get the same total back. Both passed.
 - **Agreed build split ([issue #2](https://github.com/KonradSikorski5/is117-group-business/issues/2)):** I build Version A, the "What's inside" list, and the price summary. Safwaan builds Version B, the scent picker and refill, and checkout with order history. We review each other's parts.
 - **AI help:** Claude helped find and check sources and set up the site. I checked every fact on the real pages.
-- **Still to do:** Safwaan's part, then a student outside our team tries both versions (group Build and Improve due Dec 7).
+- **Still to do:** a student outside our team tries both versions without help, and we fix what slows them down.
