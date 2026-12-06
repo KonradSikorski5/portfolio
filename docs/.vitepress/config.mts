@@ -12,6 +12,8 @@ export default defineConfig({
       { text: 'Version A', link: '/a' },
       { text: 'Version B', link: '/b' },
       { text: 'Résumé', link: '/resume' },
+      { text: 'GitHub ↗', link: 'https://github.com/KonradSikorski5' },
+      { text: 'LinkedIn ↗', link: 'https://www.linkedin.com/in/konrad-sikorski-3406323b0/' },
       { text: 'Process record ↗', link: 'https://konradsikorski5.github.io/fde-career-research/portfolio/' }
     ],
     sidebar: [
@@ -23,10 +25,6 @@ export default defineConfig({
           { text: 'Résumé', link: '/resume' }
         ]
       },
-    ],
-    socialLinks: [
-      { icon: 'github', link: 'https://github.com/KonradSikorski5' },
-      { icon: 'linkedin', link: 'https://www.linkedin.com/in/konrad-sikorski-3406323b0/' }
     ],
     outline: { level: [2, 3], label: 'On this page' },
     footer: {
