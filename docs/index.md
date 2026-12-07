@@ -4,6 +4,7 @@ NJIT Information Technology student aiming for a **solutions engineering intern*
 
 - **[Version B: problem-solving first](/b)**
 - **[Version A: projects first](/a)**
+- **[Skills the job asks for, and my proof](/skills)**
 - **[Résumé](/resume)**
 
 **Case studies:** [Full Shift](/projects/full-shift) · [Exit Fresh](/projects/exit-fresh) · [This portfolio](/projects/portfolio)

@@ -1,0 +1,16 @@
+/* The top bar has every link in it. Below 1280px wide it doesn't fit in one
+   row, so show the menu button instead and list every link in it. */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .VPNavBarMenu,
+  .VPNavBarExtra {
+    display: none !important;
+  }
+
+  .VPNavBarHamburger {
+    display: flex !important;
+  }
+
+  .VPNavScreen {
+    display: block !important;
+  }
+}
