@@ -2,6 +2,8 @@
 
 ### Full Shift: a T-shirt store for students who work
 
+[![Full Shift store, Version A](/images/full-shift-a.jpg)](/projects/full-shift)
+
 **[Read the full case study →](/projects/full-shift)**
 
 [Live site](https://konradsikorski5.github.io/is117-brand-studio-ks2334/) · [Code (GitHub)](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md) · individual project
@@ -13,6 +15,8 @@
 - **Classmate test (Dec 6):** Safwaan tried both versions without help, and both of his orders were still there after reload. On Version B he had to scroll a lot to get to the sizes, so I added a "Skip to sizes" link ([issue #10](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10)). He tried again and got there right away. He found Version A easier, and A is the one I'd launch.
 
 ### Exit Fresh: a car cleaning kit (team project with Safwaan)
+
+[![Exit Fresh store, Version A](/images/exit-fresh-a.jpg)](/projects/exit-fresh)
 
 **[Read the full case study →](/projects/exit-fresh)**
 

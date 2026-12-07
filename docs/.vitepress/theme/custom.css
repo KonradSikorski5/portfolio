@@ -14,3 +14,76 @@
     display: block !important;
   }
 }
+
+/* A calm teal accent instead of the default purple. */
+:root {
+  --vp-c-brand-1: #0f766e;
+  --vp-c-brand-2: #115e59;
+  --vp-c-brand-3: #0f766e;
+  --vp-c-brand-soft: rgb(15 118 110 / 10%);
+}
+
+/* Screenshots: soft border and rounded corners so they sit on the page. */
+.vp-doc img {
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 6%);
+}
+
+/* Home page project cards: picture, name, one line. */
+.project-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.vp-doc a.project-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 10px 10px 14px;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.vp-doc a.project-card:hover,
+.vp-doc a.project-card:focus-visible {
+  border-color: var(--vp-c-brand-1);
+  transform: translateY(-2px);
+}
+
+.vp-doc .project-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  object-position: top;
+  margin-bottom: 6px;
+  box-shadow: none;
+}
+
+.vp-doc .project-card span {
+  font-size: 14px;
+  color: var(--vp-c-text-2);
+  line-height: 1.4;
+}
+
+@media (min-width: 640px) {
+  .project-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .vp-doc a.project-card {
+    transition: none;
+  }
+
+  .vp-doc a.project-card:hover {
+    transform: none;
+  }
+}
