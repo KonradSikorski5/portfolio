@@ -3,6 +3,7 @@
 **Individual course project, IS117, Fall 2026.**
 
 **Try it:** [Version B, problem-solving first (the one I use)](/b) · [Version A, projects first](/a) · [Résumé](/resume)
+
 **Code:** [GitHub repo](https://github.com/KonradSikorski5/portfolio) · **Full record:** [Plan, Build, and Improve](https://konradsikorski5.github.io/fde-career-research/portfolio/)
 
 ## Screenshots (taken Dec 7)

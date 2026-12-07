@@ -3,6 +3,7 @@
 **Individual course project, IS117, Fall 2026.** A fictional store. No real shirts, payments, or customer data.
 
 **Try it:** [Version A, shop first (the one I'd launch)](https://konradsikorski5.github.io/is117-brand-studio-ks2334/) · [Version B, your day first](https://konradsikorski5.github.io/is117-brand-studio-ks2334/b.html)
+
 **Code:** [GitHub repo](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) · **Full record:** [SPEC.md](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/SPEC.md) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md)
 
 ## Screenshots (taken Dec 7)

@@ -1,15 +1,29 @@
-# Konrad Sikorski
+---
+layout: home
+title: Konrad Sikorski
+hero:
+  name: Konrad Sikorski
+  text: IT student at NJIT
+  tagline: I find out why things break, fix them, and explain the fix in plain steps. Looking for a solutions engineering internship.
+  actions:
+    - theme: brand
+      text: Résumé
+      link: /resume
+    - theme: alt
+      text: GitHub
+      link: https://github.com/KonradSikorski5
+    - theme: alt
+      text: LinkedIn
+      link: https://www.linkedin.com/in/konrad-sikorski-3406323b0/
+    - theme: alt
+      text: Email me
+      link: mailto:konradsikorski2005@gmail.com
+---
 
-NJIT Information Technology student aiming for a **solutions engineering intern** role.
+<div class="home-body">
 
-- **[Version B: problem-solving first](/b)**
-- **[Version A: projects first](/a)**
-- **[Skills the job asks for, and my proof](/skills)**
-- **[Résumé](/resume)**
-
-## My projects
-
-Click a picture to see how I built it.
+<h2>My projects</h2>
+<p class="home-note">Click a picture to see what I built, what I checked, and what changed after testing.</p>
 
 <div class="project-cards">
   <a class="project-card" href="./projects/full-shift">
@@ -25,10 +39,25 @@ Click a picture to see how I built it.
   <a class="project-card" href="./projects/portfolio">
     <img src="/images/portfolio-b.jpg" alt="This portfolio, Version B, starting with how I fix problems" width="1280" height="800" loading="lazy" />
     <strong>This portfolio</strong>
-    <span>Built for a solutions engineering recruiter</span>
+    <span>How I built this site for a recruiter</span>
   </a>
 </div>
 
-[GitHub](https://github.com/KonradSikorski5) · [LinkedIn](https://www.linkedin.com/in/konrad-sikorski-3406323b0/) · [Email](mailto:konradsikorski2005@gmail.com)
+<h2>What I can do for the job</h2>
+<ul class="skill-list">
+  <li><strong>Find why something broke.</strong> I watched a classmate get stuck on my store, found the cause, fixed it, and he got through on the retry.</li>
+  <li><strong>Write a clear bug ticket.</strong> Problem, steps to reproduce, fix, and how I checked it. A classmate followed only my steps and it worked.</li>
+  <li><strong>Build, test, and ship.</strong> Two working stores live online, with automated tests that run before each update.</li>
+</ul>
+<p><a class="text-link" href="./skills">See every skill with proof →</a></p>
 
-*My plan and process record are on my [documentation site](https://konradsikorski5.github.io/fde-career-research/portfolio/).*
+<h2>More</h2>
+<p class="more-links">
+  <a href="./b">Version B: problem-solving first</a> ·
+  <a href="./a">Version A: projects first</a> ·
+  <a href="https://konradsikorski5.github.io/fde-career-research/portfolio/">Plan and reviews</a> ·
+  <a href="https://github.com/KonradSikorski5/portfolio">This site's code</a>
+</p>
+<p class="home-note">These are course projects from IS117 at NJIT (Fall 2026), not paid work.</p>
+
+</div>

@@ -3,6 +3,7 @@
 **Team course project, IS117, Fall 2026. In progress.** Team: **Konrad Sikorski** ([KonradSikorski5](https://github.com/KonradSikorski5)) and **Safwaan Arif** ([safwaanarif](https://github.com/safwaanarif)). A fictional kit. No real product, payments, or customer data.
 
 **Try it:** [Version A, kit first (the one we'd launch, built by me)](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Version B, checklist first (built by Safwaan)](https://konradsikorski5.github.io/is117-group-business/store/b.html)
+
 **Code:** [Shared GitHub repo](https://github.com/KonradSikorski5/is117-group-business) · **Full record:** [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
 
 ## Screenshots (taken Dec 7)
