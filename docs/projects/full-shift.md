@@ -5,6 +5,12 @@
 **Try it:** [Version A, shop first (the one I'd launch)](https://konradsikorski5.github.io/is117-brand-studio-ks2334/) · [Version B, your day first](https://konradsikorski5.github.io/is117-brand-studio-ks2334/b.html)
 **Code:** [GitHub repo](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) · **Full record:** [SPEC.md](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/SPEC.md) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md)
 
+## Screenshots (taken Dec 7)
+
+![Version A: the shirt, price, and size buttons are right at the top](/images/full-shift-a.jpg)
+
+![Version B: "Is this your day?" comes before the sizes, with the skip link added after the classmate test](/images/full-shift-b.jpg)
+
 ## The problem and who it's for
 
 Full Shift sells one plain white T-shirt to **students who go from class straight to a shift**. They need the right size and the full price fast.

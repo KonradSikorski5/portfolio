@@ -5,6 +5,12 @@
 **Try it:** [Version B, problem-solving first (the one I use)](/b) · [Version A, projects first](/a) · [Résumé](/resume)
 **Code:** [GitHub repo](https://github.com/KonradSikorski5/portfolio) · **Full record:** [Plan, Build, and Improve](https://konradsikorski5.github.io/fde-career-research/portfolio/)
 
+## Screenshots (taken Dec 7)
+
+![Version B: starts with how I solve problems, then the projects](/images/portfolio-b.jpg)
+
+![Version A: starts with the projects](/images/portfolio-a.jpg)
+
 ## The role I want, and a real posting that shaped this site
 
 I'm aiming for a **Solutions Engineering intern** role. In my career research I compared two real postings: Legora's Forward Deployed Engineer and EliseAI's Associate Solutions Engineer ([my comparison](https://konradsikorski5.github.io/fde-career-research/compare)). Both ask for finding why something broke and explaining the fix step by step.

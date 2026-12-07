@@ -5,6 +5,12 @@
 **Try it:** [Version A, kit first (the one we'd launch, built by me)](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Version B, checklist first (built by Safwaan)](https://konradsikorski5.github.io/is117-group-business/store/b.html)
 **Code:** [Shared GitHub repo](https://github.com/KonradSikorski5/is117-group-business) · **Full record:** [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
 
+## Screenshots (taken Dec 7)
+
+![Version A: the kit, the scent picker, and the full total are side by side](/images/exit-fresh-a.jpg)
+
+![Version B: a free 5-minute car reset checklist comes before the kit](/images/exit-fresh-b.jpg)
+
 ## The customer and their goal
 
 **A commuting student** who wants a cleaner car between class and work. Their goal: pick a scent (or Unscented), add a refill if they want one, see the full price, place a demo order, and find it again after reloading.
