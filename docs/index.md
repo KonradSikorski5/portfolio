@@ -75,29 +75,45 @@ title: Konrad Sikorski
   </div>
 </section>
 
+
+
+
+</div>
+
+<div class="home-band">
+<div class="home-band-inner">
 <section class="home-section" aria-labelledby="skills-title">
   <div class="home-section-head">
     <h2 id="skills-title">What I can do</h2>
-    <p>Each one links to the proof.</p>
+    <p>Each one has a picture of the proof. Click to open it.</p>
   </div>
   <div class="skill-grid">
-    <div class="skill-item">
-      <h3>Find why something broke</h3>
-      <p>I watched a classmate get stuck on my store, found the cause, added a fix, and he got through on the retry.</p>
-      <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10">See the issue</a>
-    </div>
-    <div class="skill-item">
-      <h3>Write a clear bug ticket</h3>
-      <p>Problem, steps to reproduce, the fix, and how I checked it. A classmate followed only my steps and it worked.</p>
-      <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md">Read the ticket</a>
-    </div>
-    <div class="skill-item">
-      <h3>Build, test, and ship</h3>
-      <p>Two working stores live online, with automated tests that check them before each update.</p>
-      <a href="./skills">All skills with proof</a>
-    </div>
+    <a class="skill-item" href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/10">
+      <img src="/images/proof-skip-link.jpg" alt="The Skip to sizes and checkout link I added to Version B of my store" width="600" height="400" loading="lazy" />
+      <div class="skill-text">
+        <h3>Find why something broke</h3>
+        <p>A classmate got stuck scrolling on my store. I found the cause, added this skip link, and he got through on the retry.</p>
+        <span class="skill-link">See the issue</span>
+      </div>
+    </a>
+    <a class="skill-item" href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md">
+      <img src="/images/proof-ticket.jpg" alt="My help ticket on GitHub with the problem, impact, and steps to reproduce" width="860" height="540" loading="lazy" />
+      <div class="skill-text">
+        <h3>Write a clear bug ticket</h3>
+        <p>Problem, steps to reproduce, the fix, and how I checked it. A classmate followed only my steps and it worked.</p>
+        <span class="skill-link">Read the ticket</span>
+      </div>
+    </a>
+    <a class="skill-item" href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/actions">
+      <img src="/images/proof-tests.jpg" alt="GitHub Actions list showing my store's check and publish runs passing" width="912" height="478" loading="lazy" />
+      <div class="skill-text">
+        <h3>Build, test, and ship</h3>
+        <p>Every update to my store runs 10 server tests and 16 browser tests on GitHub before it goes live.</p>
+        <span class="skill-link">See the test runs</span>
+      </div>
+    </a>
   </div>
+  <p class="band-more"><a href="./skills">See every skill with proof →</a></p>
 </section>
-
-
+</div>
 </div>
