@@ -5,8 +5,8 @@ pageClass: home-page
 title: Konrad Sikorski
 ---
 
-<div class="home">
-
+<div class="home-hero">
+<div class="home-hero-inner">
 <section class="home-intro" aria-label="About me">
   <div>
     <p class="home-eyebrow">IT student at NJIT · Class of 2028</p>
@@ -26,6 +26,12 @@ title: Konrad Sikorski
     <div><dt>Tools I've used</dt><dd>Git and GitHub, GitHub Pages, VitePress, browser tests (Playwright), Linux shell basics</dd></div>
   </dl>
 </section>
+</div>
+</div>
+
+<div class="home">
+
+
 
 <section class="home-section" aria-labelledby="work-title">
   <div class="home-section-head">
@@ -93,9 +99,5 @@ title: Konrad Sikorski
   </div>
 </section>
 
-<div class="home-more">
-  <p><strong>Also here:</strong> <a href="./b">Version B: problem-solving first</a> · <a href="./a">Version A: projects first</a> · <a href="https://konradsikorski5.github.io/fde-career-research/portfolio/">Plan and reviews</a> · <a href="https://github.com/KonradSikorski5/portfolio">This site's code</a></p>
-  <p>These are course projects from IS117 at NJIT (Fall 2026), not paid work. AI (Claude) helped write the code; I made the decisions and checked the results.</p>
-</div>
 
 </div>
