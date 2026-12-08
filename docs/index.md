@@ -1,5 +1,7 @@
 ---
 layout: page
+navbar: false
+pageClass: home-page
 title: Konrad Sikorski
 ---
 

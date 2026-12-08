@@ -376,3 +376,8 @@
     transition: none;
   }
 }
+
+/* Home page has its links in the middle, so no top bar or "Return to top" bar. */
+.home-page .VPLocalNav {
+  display: none;
+}
