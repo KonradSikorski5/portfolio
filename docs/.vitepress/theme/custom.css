@@ -71,92 +71,308 @@
   }
 }
 
-/* Home page */
-.VPHome .VPHero .name {
-  color: var(--vp-c-text-1);
-}
-
-.VPHome .VPHero .text {
-  color: var(--vp-c-brand-1);
-}
-
-.home-body {
-  max-width: 1152px;
+/* ---------- Home page ---------- */
+.home {
+  --ink: #1f2937;
+  --muted: #4b5563;
+  --line: #e5e7eb;
+  --soft: #f6f7f8;
+  --accent: #0f766e;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 0 24px 64px;
+  padding: 48px 24px 72px;
+  color: var(--ink);
 }
 
-.home-body h2 {
-  margin: 48px 0 8px;
-  font-size: 24px;
+.home a {
+  text-decoration: none;
+}
+
+.home-intro {
+  display: grid;
+  gap: 32px;
+  align-items: start;
+}
+
+.home-eyebrow {
+  margin: 0 0 12px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.home h1 {
+  margin: 0;
+  font-size: 44px;
+  line-height: 1.1;
   font-weight: 700;
+  letter-spacing: -0.02em;
 }
 
-.home-body p,
-.home-body li {
+.home-lead {
+  margin: 16px 0 0;
+  max-width: 34em;
+  font-size: 19px;
   line-height: 1.6;
+  color: var(--muted);
 }
 
-.home-note {
-  color: var(--vp-c-text-2);
+.home-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 28px;
 }
 
-.home-body .project-cards {
+.home-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 18px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 600;
+  transition: border-color 0.15s, background-color 0.15s;
+}
+
+.home-button:hover,
+.home-button:focus-visible {
+  border-color: var(--ink);
+}
+
+.home-button.primary {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+
+.home-button.primary:hover,
+.home-button.primary:focus-visible {
+  background: #115e59;
+  border-color: #115e59;
+}
+
+.home-button svg {
+  width: 18px;
+  height: 18px;
+  fill: currentcolor;
+}
+
+.home-facts {
+  margin: 0;
+  padding: 20px 24px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--soft);
+}
+
+.home-facts div {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.home-facts div:last-child {
+  border-bottom: 0;
+}
+
+.home-facts dt {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
+}
+
+.home-facts dd {
+  margin: 2px 0 0;
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.home-section {
+  margin-top: 64px;
+}
+
+.home-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.home h2 {
+  margin: 0;
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+}
+
+.home-section-head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.work-grid {
+  display: grid;
   gap: 24px;
 }
 
-.home-body a.project-card {
+.work-card {
   display: flex;
   flex-direction: column;
-  gap: 4px;
-  padding: 12px 12px 16px;
-  border: 1px solid var(--vp-c-divider);
+  border: 1px solid var(--line);
   border-radius: 12px;
-  background: var(--vp-c-bg-soft);
-  color: var(--vp-c-text-1);
-  text-decoration: none;
-  transition: border-color 0.2s, transform 0.2s;
+  background: #fff;
+  overflow: hidden;
 }
 
-.home-body a.project-card:hover,
-.home-body a.project-card:focus-visible {
-  border-color: var(--vp-c-brand-1);
-  transform: translateY(-2px);
+.work-card-main {
+  display: block;
+  color: var(--ink);
 }
 
-.home-body .project-card img {
+.work-card img {
+  display: block;
   width: 100%;
   height: auto;
   aspect-ratio: 16 / 10;
   object-fit: cover;
   object-position: top;
-  margin-bottom: 8px;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
+  border-bottom: 1px solid var(--line);
 }
 
-.home-body .project-card strong {
-  font-size: 18px;
+.work-card-text {
+  padding: 18px 20px 8px;
 }
 
-.home-body .project-card span {
-  color: var(--vp-c-text-2);
+.work-card-text strong {
+  display: block;
+  font-size: 19px;
+}
+
+.work-card-text span {
+  display: block;
+  margin-top: 4px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+.work-tags {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.work-tags li {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.work-card-links {
+  display: flex;
+  gap: 18px;
+  margin-top: auto;
+  padding: 12px 20px 18px;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.work-card-links a {
+  color: var(--accent);
+}
+
+.work-card-links a:hover,
+.work-card-links a:focus-visible,
+.work-card-main:hover strong,
+.work-card-main:focus-visible strong {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.work-card:hover {
+  border-color: #cbd5e1;
+}
+
+.skill-grid {
+  display: grid;
+  gap: 16px;
+}
+
+.skill-item {
+  padding: 20px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.skill-item h3 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.skill-item p {
+  margin: 8px 0 12px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.55;
+}
+
+.skill-item a,
+.home-more a {
+  color: var(--accent);
+  font-weight: 600;
   font-size: 15px;
 }
 
-.skill-list {
-  padding-left: 20px;
-  list-style: disc;
+.home-more {
+  margin-top: 64px;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
 }
 
-.skill-list li {
-  margin: 8px 0;
+.home-more p {
+  margin: 0;
 }
 
-.home-body a.text-link,
-.more-links a {
-  color: var(--vp-c-brand-1);
-  font-weight: 600;
-  text-decoration: underline;
-  text-underline-offset: 3px;
+@media (min-width: 768px) {
+  .home {
+    padding: 72px 32px 96px;
+  }
+
+  .home h1 {
+    font-size: 56px;
+  }
+
+  .home-intro {
+    grid-template-columns: 1fr 340px;
+    gap: 56px;
+  }
+
+  .work-grid,
+  .skill-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home-button {
+    transition: none;
+  }
 }
