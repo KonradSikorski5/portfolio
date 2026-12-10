@@ -1,6 +1,6 @@
 # Konrad Sikorski
 
-[konradsikorski2005@gmail.com](mailto:konradsikorski2005@gmail.com) · [Portfolio](https://konradsikorski5.github.io/portfolio/) · [GitHub](https://github.com/KonradSikorski5) · [LinkedIn](https://www.linkedin.com/in/konrad-sikorski-3406323b0/)
+[konradsikorski2005@gmail.com](mailto:konradsikorski2005@gmail.com) · konradsikorski5.github.io/portfolio · github.com/KonradSikorski5 · linkedin.com/in/konrad-sikorski-3406323b0
 
 ## Direction
 NJIT Information Technology student aiming for a solutions engineering intern role.
@@ -20,12 +20,14 @@ Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · ru
 - Compared three real stores (Buck Mason, ASKET, Uniqlo) and chose an audience: students who go from class straight to work.
 - Chose the brand name, promise, and logo idea from options I compared. The code was written with AI help.
 - Answered peer review: declined to add fabric numbers I couldn't prove, and added a keyboard-focus browser test that fails if the focus outline is removed.
+- Every update runs 10 server tests and 16 browser tests on GitHub before it goes live.
 
-### Exit Fresh: team business project (with Safwaan) · IS117 · Fall 2026 · *in progress*
+### Exit Fresh: team business project (with Safwaan) · IS117 · Fall 2026
 [https://konradsikorski5.github.io/is117-group-business/](https://konradsikorski5.github.io/is117-group-business/)
 - Picked the business idea (an interior car-care kit with a scent) and checked three competitor sites (Chemical Guys, Armor All, Little Trees).
 - Wrote the shared research and set up the team's documentation site and review issues.
 - Built the kit-first store page with a "What's inside" list and a price summary that updates when a refill is added, with automated price tests. The teammate reviewed and approved it before it was merged.
+- A classmate outside the team tested both versions. We moved checkout under the total and cleared choices after ordering based on what he found.
 
 ### Career research site · IS117 · Fall 2026
 [https://konradsikorski5.github.io/fde-career-research/](https://konradsikorski5.github.io/fde-career-research/)
@@ -35,4 +37,4 @@ Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · ru
 *Note:* These are course projects, not jobs. No work experience or results are claimed.
 
 ---
-*Web version of my résumé. Last updated Dec 3, 2026.*
+*Web version of my résumé. Last updated Dec 9, 2026.*
