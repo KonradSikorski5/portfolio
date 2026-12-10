@@ -16,11 +16,11 @@
 
 Individual course project, IS117, Fall 2026. A fictional store: no real shirts, payments, or customer data. Full record: [SPEC.md](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/SPEC.md) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md)
 
-## Screenshots (taken Dec 7)
+## Screenshots (taken Dec 10)
 
 <div class="shots">
-  <figure><img src="/images/full-shift-a.jpg" alt="Version A: the shirt, price, and size buttons are right at the top"><figcaption><strong>Version A:</strong> shirt, price, and sizes first</figcaption></figure>
-  <figure><img src="/images/full-shift-b.jpg" alt="Version B: Is this your day? comes before the sizes, with a skip link to the sizes"><figcaption><strong>Version B:</strong> the class-to-shift story first, with a skip link added after the classmate test</figcaption></figure>
+  <figure><img src="/images/full-shift-a.jpg" alt="Version A: a photo of the white tee on a person, the headline, product name, and price at the top"><figcaption><strong>Version A:</strong> the shirt, price, and sizes first</figcaption></figure>
+  <figure><img src="/images/full-shift-b.jpg" alt="Version B: the skip link and Is this your day? come before the sizes"><figcaption><strong>Version B:</strong> the class-to-shift story first, with a skip link added after the classmate test</figcaption></figure>
 </div>
 
 ## The problem and who it's for
@@ -37,6 +37,7 @@ I shopped three real stores on Nov 3 (Buck Mason, ASKET, and Uniqlo) the same wa
 - **Demo checkout.** Pick a size (S–XL) and quantity (1–5), enter a fake email, and get an order number like `FS-1C530A`. Reload and the order is still in "Demo order history."
 - **Saving orders.** Run locally, a small Node server saves each order in a SQLite database and uses its own $28 price. On GitHub Pages there's no server, so orders save in the browser.
 - **Brand.** I compared a clean modernist look and a bold yellow one with the same words. I picked the yellow one because the plain one felt too simple.
+- **Real-store details (Dec 10).** A photo of the tee on a person (credited stock photo), a "$0.00 shipping" bar, a side drawer that confirms the order, and an email sign-up. The sign-up is a demo: the email stays in the browser and is never sent.
 
 ## Peer review: what people found and what changed
 

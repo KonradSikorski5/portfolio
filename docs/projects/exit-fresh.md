@@ -16,11 +16,11 @@
 
 Team course project, IS117, Fall 2026. A fictional kit: no real product, payments, or customer data. Full record: [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
 
-## Screenshots (taken Dec 9)
+## Screenshots (taken Dec 10)
 
 <div class="shots">
-  <figure><img src="/images/exit-fresh-a.jpg" alt="Version A: the kit, the scent list, and the total with checkout are side by side"><figcaption><strong>Version A:</strong> the kit and price first, checkout right under the total</figcaption></figure>
-  <figure><img src="/images/exit-fresh-b.jpg" alt="Version B: a free 5-minute car reset checklist comes before the kit"><figcaption><strong>Version B:</strong> a free 5-minute car reset checklist first</figcaption></figure>
+  <figure><img src="/images/exit-fresh-a.jpg" alt="Version A: the headline, price, and a real photo of someone detailing a car dashboard"><figcaption><strong>Version A:</strong> the kit and price first, checkout right under the total</figcaption></figure>
+  <figure><img src="/images/exit-fresh-b.jpg" alt="Version B: a free 5-minute car reset checklist comes before the kit and a photo of a car air vent"><figcaption><strong>Version B:</strong> a free 5-minute car reset checklist first</figcaption></figure>
 </div>
 
 ## The customer and their goal
@@ -35,6 +35,7 @@ I checked three competitor sites (Chemical Guys, Armor All, and Little Trees). T
 
 - Little Trees says one Vent Wrap lasts **up to 20 days**, so a scent runs out and has to be bought again. So customers **pick their scent** and can add a **refill**.
 - Armor All tells buyers to keep its wipes **in the car**. So the kit is small and the page shows exactly **what's inside**.
+- **Real-store details (Dec 10):** credited stock photos of cars in the hero, a "$0.00 shipping" bar, and a side drawer that confirms the order.
 
 ## Who built what, and who checked it
 

@@ -41,7 +41,7 @@ title: Konrad Sikorski
   <div class="work-grid">
     <article class="work-card">
       <a class="work-card-main" href="./projects/full-shift">
-        <img src="/images/full-shift-a.jpg" alt="Full Shift store: a white T-shirt with the price and size buttons" width="1280" height="800" loading="lazy" />
+        <img src="/images/full-shift-a.jpg" alt="Full Shift store: a woman in a plain white tee next to the headline and price" width="1280" height="800" loading="lazy" />
         <div class="work-card-text">
           <strong>Full Shift</strong>
           <span>A T-shirt store for students who go from class straight to work. The full price shows before checkout.</span>
@@ -52,7 +52,7 @@ title: Konrad Sikorski
     </article>
     <article class="work-card">
       <a class="work-card-main" href="./projects/exit-fresh">
-        <img src="/images/exit-fresh-a.jpg" alt="Exit Fresh store: the car kit, scent picker, and full total" width="1280" height="800" loading="lazy" />
+        <img src="/images/exit-fresh-a.jpg" alt="Exit Fresh store: the headline, price, and a photo of someone detailing a car" width="1280" height="800" loading="lazy" />
         <div class="work-card-text">
           <strong>Exit Fresh</strong>
           <span>A car cleaning kit for students who commute. I built Version A and the pricing; Safwaan built Version B and checkout.</span>
