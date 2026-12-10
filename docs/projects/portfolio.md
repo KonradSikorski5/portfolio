@@ -1,16 +1,27 @@
 # This portfolio: built for a Solutions Engineering recruiter
 
-**Individual course project, IS117, Fall 2026.**
+<div class="glance">
+<dl>
+  <div><dt>What</dt><dd>My portfolio, aimed at a solutions engineering internship</dd></div>
+  <div><dt>My role</dt><dd>Solo: career research, plan, build, checks</dd></div>
+  <div><dt>Built with</dt><dd>VitePress, GitHub Pages, GitHub Actions</dd></div>
+  <div><dt>Checked</dt><dd>Classmate walkthrough, link check, accessibility scan</dd></div>
+</dl>
+<div class="glance-actions">
+  <a class="primary" href="/portfolio/b">See Version B (the one I use)</a>
+  <a href="/portfolio/a">See Version A</a>
+  <a href="https://github.com/KonradSikorski5/portfolio">Code</a>
+</div>
+</div>
 
-**Try it:** [Version B, problem-solving first (the one I use)](/b) · [Version A, projects first](/a) · [Résumé](/resume)
-
-**Code:** [GitHub repo](https://github.com/KonradSikorski5/portfolio) · **Full record:** [Plan, Build, and Improve](https://konradsikorski5.github.io/fde-career-research/portfolio/)
+Individual course project, IS117, Fall 2026. Full record: [Plan, Build, and Improve](https://konradsikorski5.github.io/fde-career-research/portfolio/)
 
 ## Screenshots (taken Dec 7)
 
-![Version B: starts with how I solve problems, then the projects](/images/portfolio-b.jpg)
-
-![Version A: starts with the projects](/images/portfolio-a.jpg)
+<div class="shots">
+  <figure><img src="/images/portfolio-b.jpg" alt="Version B: starts with how I solve problems, then the projects"><figcaption><strong>Version B:</strong> my help ticket first, then the projects</figcaption></figure>
+  <figure><img src="/images/portfolio-a.jpg" alt="Version A: starts with the projects"><figcaption><strong>Version A:</strong> the projects first</figcaption></figure>
+</div>
 
 ## The role I want, and a real posting that shaped this site
 
@@ -37,6 +48,7 @@ I'm aiming for a **Solutions Engineering intern** role. In my career research I 
 
 - Every link on the home page, A, B, and the résumé opens (checked with a script; LinkedIn blocks scripts, so I opened it by hand).
 - All 3 repos, my résumé, GitHub, and LinkedIn are reachable in 2 taps on a phone, with no sideways scrolling.
+- An automated accessibility scan (axe) on every page, at laptop and phone width, found 0 problems on Dec 9.
 - I fixed out-of-date claims as the projects changed, like updating Exit Fresh once Safwaan's part was built.
 
 ## One decision, and how AI helped

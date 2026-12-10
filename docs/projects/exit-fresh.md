@@ -1,16 +1,27 @@
 # Exit Fresh: a car cleaning kit (team project)
 
-**Team course project, IS117, Fall 2026. In progress.** Team: **Konrad Sikorski** ([KonradSikorski5](https://github.com/KonradSikorski5)) and **Safwaan Arif** ([safwaanarif](https://github.com/safwaanarif)). A fictional kit. No real product, payments, or customer data.
+<div class="glance">
+<dl>
+  <div><dt>What</dt><dd>A small car cleaning kit with a scent you pick, for students who commute</dd></div>
+  <div><dt>Team</dt><dd>Konrad Sikorski (me) and Safwaan Arif (<a href="https://github.com/safwaanarif">safwaanarif</a>)</dd></div>
+  <div><dt>I built</dt><dd>Version A, "What's inside," the price summary, and the price tests</dd></div>
+  <div><dt>Checked</dt><dd>Partner retests and an outside classmate (both passed)</dd></div>
+</dl>
+<div class="glance-actions">
+  <a class="primary" href="https://konradsikorski5.github.io/is117-group-business/store/a.html">Try Version A (mine, the one we'd launch)</a>
+  <a href="https://konradsikorski5.github.io/is117-group-business/store/b.html">Try Version B (Safwaan's)</a>
+  <a href="https://github.com/KonradSikorski5/is117-group-business">Code</a>
+</div>
+</div>
 
-**Try it:** [Version A, kit first (the one we'd launch, built by me)](https://konradsikorski5.github.io/is117-group-business/store/a.html) · [Version B, checklist first (built by Safwaan)](https://konradsikorski5.github.io/is117-group-business/store/b.html)
+Team course project, IS117, Fall 2026. A fictional kit: no real product, payments, or customer data. Full record: [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
 
-**Code:** [Shared GitHub repo](https://github.com/KonradSikorski5/is117-group-business) · **Full record:** [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
+## Screenshots (taken Dec 9)
 
-## Screenshots (taken Dec 7)
-
-![Version A: the kit, the scent picker, and the full total are side by side](/images/exit-fresh-a.jpg)
-
-![Version B: a free 5-minute car reset checklist comes before the kit](/images/exit-fresh-b.jpg)
+<div class="shots">
+  <figure><img src="/images/exit-fresh-a.jpg" alt="Version A: the kit, the scent list, and the total with checkout are side by side"><figcaption><strong>Version A:</strong> the kit and price first, checkout right under the total</figcaption></figure>
+  <figure><img src="/images/exit-fresh-b.jpg" alt="Version B: a free 5-minute car reset checklist comes before the kit"><figcaption><strong>Version B:</strong> a free 5-minute car reset checklist first</figcaption></figure>
+</div>
 
 ## The customer and their goal
 
@@ -39,17 +50,17 @@ I checked three competitor sites (Chemical Guys, Armor All, and Little Trees). T
 | [#1](https://github.com/KonradSikorski5/is117-group-business/issues/1) | Safwaan asked if one scent strength fits everyone | Added an **Unscented** option and a short strength note for each scent |
 | [#2](https://github.com/KonradSikorski5/is117-group-business/issues/2) | Safwaan asked how the refill should be priced | The refill shows as **its own line** in the summary, so the total always matches |
 | [#5](https://github.com/KonradSikorski5/is117-group-business/issues/5) | Professor Williams asked each of us to test the other's flow | Both retests **passed** (table above) |
-| [#6](https://github.com/KonradSikorski5/is117-group-business/issues/6) | A student outside our team tries A and B with no help | **Waiting.** We asked two classmates on Dec 3 and followed up Dec 6. When they test, we'll fix what slowed them down, have them retry, and update this page |
+| [#6](https://github.com/KonradSikorski5/is117-group-business/issues/6) | Vincent Steiner, a classmate outside our team, tried A and B with no help ([comment](https://github.com/KonradSikorski5/is117-group-business/issues/6#issuecomment-7534089035)). Both worked ($23.00). He said the choices stayed checked after ordering, and he had to scroll to reach the refill box and email | **Fixed both** ([ab8df56](https://github.com/KonradSikorski5/is117-group-business/commit/ab8df56)). Refill, email, and the order button now sit right under the total, like a normal store's checkout, and everything clears after an order. Asked him to retry on Dec 9 |
 
 ## How I checked it
 
 - The price tests pass ($18.00, and $23.00 with a refill).
-- On the live A and B: ordering with no scent or a bad email shows an error and saves nothing, the order comes back after reload, and there's no sideways scrolling at phone width.
+- On A and B after the Dec 9 checkout fix: ordering with no scent or a bad email shows an error and saves nothing, the choices clear after an order, the order comes back after reload, and there's no sideways scrolling at phone width.
 - An automated accessibility scan on Dec 6 found one problem on both versions: the "No demo orders yet" text was too light. I made it darker ([commit 9b095cf](https://github.com/KonradSikorski5/is117-group-business/commit/9b095cf)), and the scan now finds 0 problems.
 
 ## Why we'd launch Version A
 
-A student who wants to buy fast sees what's inside, the price, and the scent picker first. Both versions passed our partner retests, so this choice isn't based on an outside tester yet. If the outside tester finds B easier, we'll switch and say why.
+A student who wants to buy fast sees what's inside, the price, and the scent picker first. Both versions passed our partner retests and Vincent's outside test. Vincent liked B's look better, but both worked the same for him, so we kept A because it gets a commuter to the price fastest.
 
 ## AI help
 
@@ -58,6 +69,6 @@ We used Claude to help write the code and the pages. I checked every result myse
 ## Limits and what's next
 
 - Orders only save in the browser (localStorage). There's no server for this store.
-- The outside tester hasn't tried it yet, so that part is still in progress.
+- One outside classmate tested it. More testers would make the result stronger.
 
 [← Back to my portfolio](/)

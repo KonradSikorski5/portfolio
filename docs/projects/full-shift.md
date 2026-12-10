@@ -1,16 +1,27 @@
 # Full Shift: a T-shirt store for students who work
 
-**Individual course project, IS117, Fall 2026.** A fictional store. No real shirts, payments, or customer data.
+<div class="glance">
+<dl>
+  <div><dt>What</dt><dd>A one-shirt store for students who go from class straight to work</dd></div>
+  <div><dt>My role</dt><dd>Solo: research, plan, build, tests</dd></div>
+  <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Node + SQLite (local), GitHub Pages</dd></div>
+  <div><dt>Checked</dt><dd>10 server tests, 16 browser tests, and a classmate test</dd></div>
+</dl>
+<div class="glance-actions">
+  <a class="primary" href="https://konradsikorski5.github.io/is117-brand-studio-ks2334/">Try Version A (the one I'd launch)</a>
+  <a href="https://konradsikorski5.github.io/is117-brand-studio-ks2334/b.html">Try Version B</a>
+  <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334">Code</a>
+</div>
+</div>
 
-**Try it:** [Version A, shop first (the one I'd launch)](https://konradsikorski5.github.io/is117-brand-studio-ks2334/) · [Version B, your day first](https://konradsikorski5.github.io/is117-brand-studio-ks2334/b.html)
-
-**Code:** [GitHub repo](https://github.com/KonradSikorski5/is117-brand-studio-ks2334) · **Full record:** [SPEC.md](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/SPEC.md) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md)
+Individual course project, IS117, Fall 2026. A fictional store: no real shirts, payments, or customer data. Full record: [SPEC.md](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/SPEC.md) · [Research](https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/Research.md)
 
 ## Screenshots (taken Dec 7)
 
-![Version A: the shirt, price, and size buttons are right at the top](/images/full-shift-a.jpg)
-
-![Version B: "Is this your day?" comes before the sizes, with the skip link added after the classmate test](/images/full-shift-b.jpg)
+<div class="shots">
+  <figure><img src="/images/full-shift-a.jpg" alt="Version A: the shirt, price, and size buttons are right at the top"><figcaption><strong>Version A:</strong> shirt, price, and sizes first</figcaption></figure>
+  <figure><img src="/images/full-shift-b.jpg" alt="Version B: Is this your day? comes before the sizes, with a skip link to the sizes"><figcaption><strong>Version B:</strong> the class-to-shift story first, with a skip link added after the classmate test</figcaption></figure>
+</div>
 
 ## The problem and who it's for
 
