@@ -34,7 +34,7 @@ I'm aiming for a **Solutions Engineering intern** role. In my career research I 
 - **Two layouts with the same content.** Version A shows my projects first. Version B shows the help ticket first. Both are built from the same shared parts, so they can't drift apart.
 - **Why I use B:** Professor Williams said to put the help ticket first for a Solutions Engineering recruiter, and it shows the skill the role asks for before anything else.
 - **What a hiring manager can find:** my role, both case studies ([Full Shift](/projects/full-shift) and [Exit Fresh](/projects/exit-fresh)), what I built in the group project, my [résumé](/resume), [GitHub](https://github.com/KonradSikorski5), [LinkedIn](https://www.linkedin.com/in/konrad-sikorski-3406323b0/), and all 3 repos: [T-shirt](https://github.com/KonradSikorski5/is117-brand-studio-ks2334), [group](https://github.com/KonradSikorski5/is117-group-business), and [portfolio](https://github.com/KonradSikorski5/portfolio).
-- **Honest labels:** these are course projects, not paid work, and the group project is labeled "in progress." My full career reflection stays private in Canvas.
+- **Honest labels:** these are course projects, not paid work, and anything unfinished is labeled. My full career reflection stays private in Canvas.
 
 ## Peer review: what people found and what changed
 
@@ -62,6 +62,6 @@ Claude helped me compare page options, set up this site, and run the link checks
 ## Limits and what's next
 
 - These are course projects, so they show what I can do in class, not on a job yet.
-- Exit Fresh is still in progress. When the outside tester finishes, I'll update the same case study.
+- Exit Fresh's outside tester still has to retry after our checkout fix. When he does, I'll update the same case study.
 
 [← Back to my portfolio](/)
