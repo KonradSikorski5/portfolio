@@ -394,7 +394,7 @@
   --line: #e2e8f0;
   --soft: #eff4ff;
   --accent: #1d4ed8;
-  background: #0f1f3d;
+  background: #0b1220;
   color: #fff;
 }
 
@@ -418,7 +418,17 @@
 }
 
 .home-hero .home-eyebrow {
-  color: #93b4ff;
+  color: #f87171;
+}
+
+/* Small red bar above the name: my colors are blue, black, and red */
+.home-hero .home-eyebrow::before {
+  content: '';
+  display: block;
+  width: 40px;
+  height: 3px;
+  margin-bottom: 12px;
+  background: #ef4444;
 }
 
 .home-hero .home-lead {
@@ -451,7 +461,7 @@
 
 .home-hero .home-facts {
   border-color: rgb(255 255 255 / 15%);
-  background: #172a4f;
+  background: #131c2e;
 }
 
 .home-hero .home-facts div {
@@ -616,7 +626,7 @@
 
 /* Navy footer to close the page */
 .VPFooter {
-  background: #0f1f3d !important;
+  background: #0b1220 !important;
   border-top: 0 !important;
   color: #cbd5e1;
 }
