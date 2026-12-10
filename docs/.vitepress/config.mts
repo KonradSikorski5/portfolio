@@ -26,7 +26,7 @@ export default defineConfig({
     ],
     outline: { level: [2, 3], label: 'On this page' },
     footer: {
-      message: '<a href="/portfolio/a">Version A</a> · <a href="/portfolio/b">Version B</a> · <a href="https://konradsikorski5.github.io/fde-career-research/portfolio/">Plan and reviews</a> · <a href="https://konradsikorski5.github.io/fde-career-research/">Career research</a> · <a href="https://github.com/KonradSikorski5/portfolio">Site code</a>',
+      message: '<a href="/portfolio/a">This site: Version A</a> · <a href="/portfolio/b">Version B</a> · <a href="https://konradsikorski5.github.io/fde-career-research/portfolio/">Plan and reviews</a> · <a href="https://konradsikorski5.github.io/fde-career-research/">Career research</a> · <a href="https://github.com/KonradSikorski5/portfolio">Site code</a>',
       copyright: 'Course projects from IS117 at NJIT (Fall 2026), not paid work. AI (Claude) helped write the code; I made the decisions and checked the results.'
     }
   }
