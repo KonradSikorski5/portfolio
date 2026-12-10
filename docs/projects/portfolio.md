@@ -62,6 +62,5 @@ Claude helped me compare page options, set up this site, and run the link checks
 ## Limits and what's next
 
 - These are course projects, so they show what I can do in class, not on a job yet.
-- Exit Fresh's outside tester still has to retry after our checkout fix. When he does, I'll update the same case study.
 
 [← Back to my portfolio](/)
