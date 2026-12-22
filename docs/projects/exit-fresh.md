@@ -16,7 +16,7 @@
 
 Team course project, IS117, Fall 2026. A fictional kit: no real product, payments, or customer data. Full record: [Build A/B](https://konradsikorski5.github.io/is117-group-business/build) · [Improve](https://konradsikorski5.github.io/is117-group-business/improve) · [Research](https://konradsikorski5.github.io/is117-group-business/research)
 
-## Screenshots (taken Dec 10)
+## Screenshots (taken Dec 22)
 
 <div class="shots">
   <figure><img src="/images/exit-fresh-a.jpg" alt="Version A: the headline, price, and a real photo of someone detailing a car dashboard"><figcaption><strong>Version A:</strong> the kit and price first, checkout right under the total</figcaption></figure>

@@ -893,3 +893,64 @@
     aspect-ratio: 2 / 1;
   }
 }
+
+/* A faint blueprint grid behind the top band: a technical feel without glow effects.
+   It sits behind the text (pointer-events: none) and fades out toward the bottom. */
+.home-hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.home-hero::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(rgb(255 255 255 / 6%) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(255 255 255 / 6%) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: linear-gradient(to bottom, #000 40%, transparent);
+  pointer-events: none;
+}
+
+.home-hero-inner {
+  position: relative;
+}
+
+/* Small labels in a monospace font, like a spec sheet */
+.home-hero .home-eyebrow,
+.home-hero .home-facts dt,
+.other-card .other-course,
+.ticket-lines dt,
+.home .work-tags li {
+  font-family: ui-monospace, 'Cascadia Code', Consolas, monospace;
+  letter-spacing: 0.02em;
+}
+
+/* Cards lift a little on hover */
+.home .work-card,
+.other-card,
+.home-band a.skill-item {
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.home .work-card:hover,
+.other-card:hover,
+.home-band a.skill-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgb(15 31 61 / 10%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .home .work-card,
+  .other-card,
+  .home-band a.skill-item {
+    transition: none;
+  }
+
+  .home .work-card:hover,
+  .other-card:hover,
+  .home-band a.skill-item:hover {
+    transform: none;
+  }
+}

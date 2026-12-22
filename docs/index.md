@@ -105,7 +105,7 @@ title: Konrad Sikorski
 <section class="home-section" aria-labelledby="other-title">
   <div class="home-section-head">
     <h2 id="other-title">Other projects</h2>
-    <p>From my other NJIT classes this semester.</p>
+    <p>From my other NJIT classes: IT202, IT230, IT310, and IT340.</p>
   </div>
   <div class="other-grid">
     <article class="other-card">
@@ -125,6 +125,23 @@ title: Konrad Sikorski
       <h3>First Node.js web server</h3>
       <p>An Express server with three routes that return the right status codes and text, checked by a Jest test suite.</p>
       <div class="other-links"><a href="https://github.com/KonradSikorski5/is117-web-server">Code</a></div>
+    </article>
+    <article class="other-card">
+      <p class="other-course">IT202 · Solo</p>
+      <h3>Moving On Up</h3>
+      <p>A PHP and MySQL site for a moving company. A rep signs in, then creates client accounts, books or cancels a move, and saves special instructions. My last IT202 project added a simple chat page.</p>
+      <div class="other-links"><a href="https://web.njit.edu/~ks2334/project2.html">Live site</a><a href="https://github.com/KonradSikorski5/IT202-Project--ks2334-">Code</a></div>
+    </article>
+    <article class="other-card">
+      <p class="other-course">IT230 · Security labs</p>
+      <h3>Think like a hacker</h3>
+      <p>Hands-on labs: scanned networks with nmap and Nessus, ran the log4j exploit in a lab, watched a man-in-the-middle attack with Scapy, and looked at how malware behaves.</p>
+    </article>
+    <article class="other-card">
+      <p class="other-course">IT340 · Linux labs</p>
+      <h3>Linux servers from scratch</h3>
+      <p>Installed Ubuntu virtual machines, managed users and permissions, built a small network between VMs, and locked it down with SSH and a UFW firewall. That setup became BookBin.</p>
+      <div class="other-links"><a href="https://github.com/KonradSikorski5/IT-340-Lab_4">Lab 4 script</a></div>
     </article>
   </div>
 </section>

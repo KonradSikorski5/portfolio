@@ -8,7 +8,7 @@ NJIT Information Technology student aiming for a solutions engineering intern ro
 ## Education
 - New Jersey Institute of Technology, Newark, NJ
 - B.S. in Information Technology · Expected May 2028
-- Courses: IS117 (Website Development), IT340, IT310 (E-Commerce), IT202
+- Courses: IS117 (Website Development), IT202 (PHP and MySQL), IT230 (Security), IT310 (E-Commerce), IT340 (Linux)
 
 ## Skills I can show
 JavaScript · Node.js and Express · MongoDB · Linux servers (Ubuntu, nginx, UFW firewall, cron) · Git and GitHub · GitHub Pages · VitePress · browser tests (Playwright) · competitive research · user stories and acceptance checks · peer review on GitHub issues · AI-assisted coding (Claude)
@@ -46,6 +46,10 @@ JavaScript · Node.js and Express · MongoDB · Linux servers (Ubuntu, nginx, UF
 [web.njit.edu/~ks2334](https://web.njit.edu/~ks2334/)
 - Built the team's store for remote device security help: services, search, cart, and test PayPal checkout.
 - Connected it to a Supabase database that works out the order price itself, so a shopper can't change it in the browser.
+
+### Moving On Up: moving company site · IT202 · Fall 2026
+[web.njit.edu/~ks2334/project2.html](https://web.njit.edu/~ks2334/project2.html)
+- Built a PHP and MySQL site where a rep signs in, creates client accounts, books or cancels moves, and saves special instructions.
 
 *Note:* These are course projects, not jobs. No work experience or results are claimed.
 
