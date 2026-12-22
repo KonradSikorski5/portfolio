@@ -8,10 +8,10 @@ NJIT Information Technology student aiming for a solutions engineering intern ro
 ## Education
 - New Jersey Institute of Technology, Newark, NJ
 - B.S. in Information Technology · Expected May 2028
-- Courses: IS117 (Website Development), IT340, IT202
+- Courses: IS117 (Website Development), IT340, IT310 (E-Commerce), IT202
 
 ## Skills I can show
-Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · running browser tests (Playwright) · Linux shell basics · competitive research · user stories and acceptance checks · peer review on GitHub issues · AI-assisted coding (Claude)
+JavaScript · Node.js and Express · MongoDB · Linux servers (Ubuntu, nginx, UFW firewall, cron) · Git and GitHub · GitHub Pages · VitePress · browser tests (Playwright) · competitive research · user stories and acceptance checks · peer review on GitHub issues · AI-assisted coding (Claude)
 
 ## Course projects
 
@@ -34,7 +34,20 @@ Git and GitHub · GitHub Pages · Markdown documentation sites (VitePress) · ru
 - Collected 19 real Forward Deployed Engineer job postings from employer job boards and checked every link.
 - Compared two roles side by side and turned one finding into a portfolio decision.
 
+## Other class projects
+
+### BookBin: book search website · IT340 · Fall 2026
+[github.com/KonradSikorski5/IT340-BookBin](https://github.com/KonradSikorski5/IT340-BookBin)
+- Ran the site on 3 Ubuntu virtual machines: nginx for the pages, Node.js and Express for the server, MongoDB for the data.
+- Built sign-up and log-in with hashed passwords, plus an emailed 6-digit code sent by a bash script on a cron timer.
+- Set up a firewall so each machine only accepts traffic from the one in front of it.
+
+### TechShield Solutions: e-commerce capstone (team of 5) · IT310 · Fall 2026
+[web.njit.edu/~ks2334](https://web.njit.edu/~ks2334/)
+- Built the team's store for remote device security help: services, search, cart, and test PayPal checkout.
+- Connected it to a Supabase database that works out the order price itself, so a shopper can't change it in the browser.
+
 *Note:* These are course projects, not jobs. No work experience or results are claimed.
 
 ---
-*Web version of my résumé. Last updated Dec 9, 2026.*
+*Web version of my résumé. Last updated Dec 22, 2026.*

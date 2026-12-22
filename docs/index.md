@@ -23,7 +23,7 @@ title: Konrad Sikorski
     <div><dt>Studying</dt><dd>B.S. Information Technology, NJIT, expected May 2028</dd></div>
     <div><dt>Looking for</dt><dd>A solutions engineering internship</dd></div>
     <div><dt>Good at</dt><dd>Finding the cause of a problem, testing the fix, and writing it up clearly</dd></div>
-    <div><dt>Tools I've used</dt><dd>Git and GitHub, GitHub Pages, VitePress, browser tests (Playwright), Linux shell basics</dd></div>
+    <div><dt>Tools I've used</dt><dd>JavaScript, Node.js and Express, MongoDB, Linux servers (Ubuntu, nginx), Git and GitHub, browser tests (Playwright)</dd></div>
   </dl>
 </section>
 </div>
@@ -33,10 +33,33 @@ title: Konrad Sikorski
 
 
 
+<section class="home-section" aria-labelledby="ticket-title">
+  <div class="home-section-head">
+    <h2 id="ticket-title">Start here: one bug ticket</h2>
+    <p>The kind of work a Solutions Engineer does every day, in four lines.</p>
+  </div>
+  <div class="ticket-feature">
+    <img src="/images/proof-ticket.jpg" alt="My help ticket on GitHub with the problem, impact, and steps to reproduce" width="860" height="540" loading="lazy" />
+    <div>
+      <dl class="ticket-lines">
+        <div><dt>Problem</dt><dd>A reviewer asked: can a shopper using only the keyboard see which shirt size is selected?</dd></div>
+        <div><dt>What I tried</dt><dd>I followed the steps myself in a real browser with Tab and the arrow keys.</dd></div>
+        <div><dt>Fix</dt><dd>The outline already worked, so I added a browser test that fails if it ever disappears.</dd></div>
+        <div><dt>How I checked</dt><dd>I removed the outline on purpose and the test failed. Then Safwaan followed only my written steps, and it worked.</dd></div>
+      </dl>
+      <div class="ticket-links">
+        <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md">Read the full ticket</a>
+        <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/issues/5">Reviewer's issue #5</a>
+        <a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/pull/8">Safwaan's retry (PR #8)</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="home-section" aria-labelledby="work-title">
   <div class="home-section-head">
-    <h2 id="work-title">Projects</h2>
-    <p>Click a project to see what I built, how I checked it, and what changed after testing.</p>
+    <h2 id="work-title">IS117 projects</h2>
+    <p>Each case study shows what I built, the peer review, what I changed, and the retest.</p>
   </div>
   <div class="work-grid">
     <article class="work-card">
@@ -48,7 +71,7 @@ title: Konrad Sikorski
           <ul class="work-tags"><li>Solo</li><li>JavaScript</li><li>Automated tests</li></ul>
         </div>
       </a>
-      <div class="work-card-links"><a href="./projects/full-shift">Read more</a><a href="https://konradsikorski5.github.io/is117-brand-studio-ks2334/">Try the store</a></div>
+      <div class="work-card-links"><a href="./projects/full-shift">Case study</a><a href="https://konradsikorski5.github.io/is117-brand-studio-ks2334/">Try the store</a><a href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334">Code</a></div>
     </article>
     <article class="work-card">
       <a class="work-card-main" href="./projects/exit-fresh">
@@ -59,7 +82,7 @@ title: Konrad Sikorski
           <ul class="work-tags"><li>Team of 2</li><li>JavaScript</li><li>Code review</li></ul>
         </div>
       </a>
-      <div class="work-card-links"><a href="./projects/exit-fresh">Read more</a><a href="https://konradsikorski5.github.io/is117-group-business/store/a.html">Try the store</a></div>
+      <div class="work-card-links"><a href="./projects/exit-fresh">Case study</a><a href="https://konradsikorski5.github.io/is117-group-business/store/a.html">Try the store</a><a href="https://github.com/KonradSikorski5/is117-group-business">Code</a></div>
     </article>
     <article class="work-card">
       <a class="work-card-main" href="./projects/portfolio">
@@ -70,13 +93,41 @@ title: Konrad Sikorski
           <ul class="work-tags"><li>Solo</li><li>Career research</li><li>Peer tested</li></ul>
         </div>
       </a>
-      <div class="work-card-links"><a href="./projects/portfolio">Read more</a><a href="https://github.com/KonradSikorski5/portfolio">Code</a></div>
+      <div class="work-card-links"><a href="./projects/portfolio">Case study</a><a href="https://github.com/KonradSikorski5/portfolio">Code</a></div>
     </article>
   </div>
 </section>
 
 
 
+
+
+<section class="home-section" aria-labelledby="other-title">
+  <div class="home-section-head">
+    <h2 id="other-title">Other projects</h2>
+    <p>From my other NJIT classes this semester.</p>
+  </div>
+  <div class="other-grid">
+    <article class="other-card">
+      <p class="other-course">IT340 · Solo</p>
+      <h3>BookBin</h3>
+      <p>A book search site running on 3 Ubuntu virtual machines: nginx, a Node.js and Express back end, and MongoDB. Accounts need an emailed code to log in, and a firewall lets each machine talk only to the next one.</p>
+      <div class="other-links"><a href="https://github.com/KonradSikorski5/IT340-BookBin">Code and setup</a></div>
+    </article>
+    <article class="other-card">
+      <p class="other-course">IT310 capstone · Team of 5</p>
+      <h3>TechShield Solutions</h3>
+      <p>An online store for remote device security help for older adults. I built the site: a cart, search, test PayPal checkout, and a database that works out the price itself so a shopper can't change it.</p>
+      <div class="other-links"><a href="https://web.njit.edu/~ks2334/">Live site</a><a href="https://github.com/KonradSikorski5/techshield-solutions">Code</a></div>
+    </article>
+    <article class="other-card">
+      <p class="other-course">IS117 · Solo</p>
+      <h3>First Node.js web server</h3>
+      <p>An Express server with three routes that return the right status codes and text, checked by a Jest test suite.</p>
+      <div class="other-links"><a href="https://github.com/KonradSikorski5/is117-web-server">Code</a></div>
+    </article>
+  </div>
+</section>
 
 </div>
 
@@ -94,14 +145,6 @@ title: Konrad Sikorski
         <h3>Find why something broke</h3>
         <p>A classmate got stuck scrolling on my store. I found the cause, added this skip link, and he got through on the retry.</p>
         <span class="skill-link">See the issue</span>
-      </div>
-    </a>
-    <a class="skill-item" href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/blob/main/docs/help-ticket-size-focus.md">
-      <img src="/images/proof-ticket.jpg" alt="My help ticket on GitHub with the problem, impact, and steps to reproduce" width="860" height="540" loading="lazy" />
-      <div class="skill-text">
-        <h3>Write a clear bug ticket</h3>
-        <p>Problem, steps to reproduce, the fix, and how I checked it. A classmate followed only my steps and it worked.</p>
-        <span class="skill-link">Read the ticket</span>
       </div>
     </a>
     <a class="skill-item" href="https://github.com/KonradSikorski5/is117-brand-studio-ks2334/actions">
