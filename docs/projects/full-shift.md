@@ -5,7 +5,7 @@
   <div><dt>What</dt><dd>A one-shirt store for students who go from class straight to work</dd></div>
   <div><dt>My role</dt><dd>Solo: research, plan, build, tests</dd></div>
   <div><dt>Built with</dt><dd>HTML, CSS, JavaScript, Node + SQLite (local), GitHub Pages</dd></div>
-  <div><dt>Checked</dt><dd>10 server tests, 18 browser tests, and a classmate test</dd></div>
+  <div><dt>Checked</dt><dd>10 server tests, 19 browser tests, and a classmate test</dd></div>
 </dl>
 <div class="glance-actions">
   <a class="primary" href="https://konradsikorski5.github.io/is117-brand-studio-ks2334/">Try Version A (the one I'd launch)</a>
@@ -38,7 +38,7 @@ I shopped three real stores on Nov 3 (Buck Mason, ASKET, and Uniqlo) the same wa
 - **Saving orders.** Run locally, a small Node server saves each order in a SQLite database and uses its own $28 price. On GitHub Pages there's no server, so orders save in the browser.
 - **Brand.** I compared a clean modernist look and a bold yellow one with the same words. I picked the yellow one because the plain one felt too simple.
 - **Real-store details (Dec 10).** A photo of the tee on a person (credited stock photo), a "$0.00 shipping" bar, a side drawer that confirms the order, and an email sign-up. The sign-up is a demo: the email stays in the browser and is never sent.
-- **Store upgrades (Dec 22).** − and + buttons for quantity, the chosen size lights up in the size guide, a bar at the bottom of phones with the live total, and a short FAQ. Every FAQ answer says it's a demo. Two new browser tests check the buttons and the phone bar.
+- **Store upgrades (Dec 22).** − and + buttons for quantity, the chosen size lights up in the size guide, a bar at the bottom of phones with the live total, and a short FAQ. Every FAQ answer says it's a demo. Three new browser tests check the buttons, the phone bar, and that the email popup never covers checkout once you start an order.
 
 ## Peer review: what people found and what changed
 
@@ -55,7 +55,7 @@ My professor also asked me to remove "comfortable" claims I couldn't prove, and 
 
 ## How I checked it
 
-- 10 of 10 server tests and 18 of 18 browser tests pass, including an automated accessibility scan on A and B and a phone-width check.
+- 10 of 10 server tests and 18 of 19 browser tests pass, including an automated accessibility scan on A and B and a phone-width check.
 - On the live site at phone width (375px): no sideways scrolling, and the order number and total are the same after reload on A and B.
 - Every link on A and B opens.
 
