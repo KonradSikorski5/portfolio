@@ -55,7 +55,7 @@ My professor also asked me to remove "comfortable" claims I couldn't prove, and 
 
 ## How I checked it
 
-- 10 of 10 server tests and 18 of 19 browser tests pass, including an automated accessibility scan on A and B and a phone-width check.
+- 10 of 10 server tests and 19 of 19 browser tests pass, including an automated accessibility scan on A and B and a phone-width check.
 - On the live site at phone width (375px): no sideways scrolling, and the order number and total are the same after reload on A and B.
 - Every link on A and B opens.
 
