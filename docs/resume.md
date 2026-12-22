@@ -20,9 +20,9 @@ JavaScript · Node.js and Express · MongoDB · Linux servers (Ubuntu, nginx, UF
 - Compared three real stores (Buck Mason, ASKET, Uniqlo) and chose an audience: students who go from class straight to work.
 - Chose the brand name, promise, and logo idea from options I compared. The code was written with AI help.
 - Answered peer review: declined to add fabric numbers I couldn't prove, and added a keyboard-focus browser test that fails if the focus outline is removed.
-- Every update runs 10 server tests and 16 browser tests on GitHub before it goes live.
+- Every update runs 10 server tests and 18 browser tests on GitHub before it goes live.
 
-### Exit Fresh: team business project (with Safwaan) · IS117 · Fall 2026
+### Exit Fresh: team business project (with Safwaan Arif) · IS117 · Fall 2026
 [https://konradsikorski5.github.io/is117-group-business/](https://konradsikorski5.github.io/is117-group-business/)
 - Picked the business idea (an interior car-care kit with a scent) and checked three competitor sites (Chemical Guys, Armor All, Little Trees).
 - Wrote the shared research and set up the team's documentation site and review issues.

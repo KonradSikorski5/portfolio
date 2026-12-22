@@ -36,7 +36,7 @@ title: Konrad Sikorski
 <section class="home-section" aria-labelledby="ticket-title">
   <div class="home-section-head">
     <h2 id="ticket-title">Start here: one bug ticket</h2>
-    <p>The kind of work a Solutions Engineer does every day, in four lines.</p>
+    <p>A real Solutions Engineer posting (EliseAI) asks for bug tickets with steps to reproduce, so I lead with one.</p>
   </div>
   <div class="ticket-feature">
     <img src="/images/proof-ticket.jpg" alt="My help ticket on GitHub with the problem, impact, and steps to reproduce" width="860" height="540" loading="lazy" />
@@ -168,7 +168,7 @@ title: Konrad Sikorski
       <img src="/images/proof-tests.jpg" alt="GitHub Actions list showing my store's check and publish runs passing" width="912" height="478" loading="lazy" />
       <div class="skill-text">
         <h3>Build, test, and ship</h3>
-        <p>Every update to my store runs 10 server tests and 16 browser tests on GitHub before it goes live.</p>
+        <p>Every update to my store runs 10 server tests and 18 browser tests on GitHub before it goes live.</p>
         <span class="skill-link">See the test runs</span>
       </div>
     </a>
