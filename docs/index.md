@@ -168,7 +168,7 @@ title: Konrad Sikorski
       <img src="/images/proof-tests.jpg" alt="GitHub Actions list showing my store's check and publish runs passing" width="912" height="478" loading="lazy" />
       <div class="skill-text">
         <h3>Build, test, and ship</h3>
-        <p>Every update to my store runs 10 server tests and 19 browser tests on GitHub before it goes live.</p>
+        <p>Every update to my store runs 10 server tests and 21 browser tests on GitHub before it goes live.</p>
         <span class="skill-link">See the test runs</span>
       </div>
     </a>
